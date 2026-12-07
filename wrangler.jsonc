@@ -15,12 +15,13 @@
       "service": "kamsmicmall"
     }
   ],
-  // Custom domains: uncomment once kamsmicmall.com shows "Active" in
-  // Cloudflare, then deploy again. See README, "Connect the domain".
-  // "routes": [
-  //   { "pattern": "kamsmicmall.com", "custom_domain": true },
-  //   { "pattern": "www.kamsmicmall.com", "custom_domain": true }
-  // ],
+  // The site lives on kamsmicmall.com only, not on a workers.dev address.
+  "workers_dev": false,
+  // Custom domains. Cloudflare creates the DNS records and SSL certificates.
+  "routes": [
+    { "pattern": "kamsmicmall.com", "custom_domain": true },
+    { "pattern": "www.kamsmicmall.com", "custom_domain": true }
+  ],
   "observability": {
     "enabled": true
   }

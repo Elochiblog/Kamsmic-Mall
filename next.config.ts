@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   poweredByHeader: false,
+  // One address for Google: send www.kamsmicmall.com to kamsmicmall.com.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.kamsmicmall.com" }],
+        destination: "https://kamsmicmall.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {
