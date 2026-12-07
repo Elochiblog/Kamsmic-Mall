@@ -1,0 +1,10 @@
+# Copy this file to .dev.vars for local development.
+# In production, set the same names in Cloudflare:
+#   Workers & Pages > kamsmicmall > Settings > Variables and Secrets
+NEXTJS_ENV=development
+
+# Email delivery for the enquiry form (https://resend.com, free tier is enough).
+# If these are empty, the form still works: it opens WhatsApp with the message.
+RESEND_API_KEY=
+ENQUIRY_TO_EMAIL=leasing@kamsmicmall.com
+ENQUIRY_FROM_EMAIL=Kamsmic Website <website@kamsmicmall.com>

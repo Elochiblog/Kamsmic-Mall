@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kamsmicmall",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      // Self-reference binding: the service name must match "name" above.
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "kamsmicmall"
+    }
+  ],
+  // Custom domains: uncomment once kamsmicmall.com shows "Active" in
+  // Cloudflare, then deploy again. See README, "Connect the domain".
+  // "routes": [
+  //   { "pattern": "kamsmicmall.com", "custom_domain": true },
+  //   { "pattern": "www.kamsmicmall.com", "custom_domain": true }
+  // ],
+  "observability": {
+    "enabled": true
+  }
+}
