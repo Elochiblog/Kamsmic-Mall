@@ -6,5 +6,5 @@ NEXTJS_ENV=development
 # Email delivery for the enquiry form (https://resend.com, free tier is enough).
 # If these are empty, the form still works: it opens WhatsApp with the message.
 RESEND_API_KEY=
-ENQUIRY_TO_EMAIL=leasing@kamsmicmall.com
+ENQUIRY_TO_EMAIL=shop@kamsmicmall.com
 ENQUIRY_FROM_EMAIL=Kamsmic Website <website@kamsmicmall.com>

@@ -82,7 +82,7 @@ To publish any later change, run `npm run deploy` again.
 
 ## Email
 
-**Receive mail at leasing@kamsmicmall.com for free:** in Cloudflare, go to **kamsmicmall.com → Email → Email Routing** and forward `leasing@` to the leasing team's Gmail.
+**Receive mail at shop@kamsmicmall.com for free:** this is set up with Cloudflare Email Routing (**Email Service → Email Routing → kamsmicmall.com**), which forwards `shop@` to kamsmicmall@gmail.com. `shop@kamsmicmall.com` is the only address in use; it is set as `email` in `src/content/site.ts`.
 
 **Get form enquiries by email:**
 
@@ -91,7 +91,7 @@ To publish any later change, run `npm run deploy` again.
    ```bash
    npx wrangler secret put RESEND_API_KEY
    ```
-3. Optional: set `ENQUIRY_TO_EMAIL` and `ENQUIRY_FROM_EMAIL` under **Workers & Pages → kamsmicmall → Settings → Variables and Secrets**.
+3. Optional: enquiries go to `shop@kamsmicmall.com` by default. To change that, set `ENQUIRY_TO_EMAIL` and `ENQUIRY_FROM_EMAIL` under **Workers & Pages → kamsmicmall → Settings → Variables and Secrets**.
 
 Until the key is set, the form still works: after sending, it offers to continue on WhatsApp with the visitor's details already typed in.
 
