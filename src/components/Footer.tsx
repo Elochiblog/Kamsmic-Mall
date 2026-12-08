@@ -1,5 +1,12 @@
 import Link from "next/link";
-import { site, whatsappLink } from "@/content/site";
+import { site, telLink, whatsappLink } from "@/content/site";
+
+const socialLabels: Record<string, string> = {
+  facebook: "Facebook",
+  instagram: "Instagram",
+  tiktok: "TikTok",
+  youtube: "YouTube",
+};
 
 export function Footer() {
   const socials = Object.entries(site.social).filter(([, url]) => url);
@@ -24,18 +31,20 @@ export function Footer() {
           <p className="font-semibold text-white">Contact us</p>
           <ul className="mt-3 space-y-2">
             <li>
-              <a href={whatsappLink()} className="hover:text-white">
-                WhatsApp {site.phoneDisplay}
+              Call/WhatsApp:{" "}
+              <a href={telLink()} className="whitespace-nowrap text-white hover:text-gold">
+                {site.phoneDisplay}
               </a>
             </li>
             <li>
-              <a href={`tel:${site.phoneDisplay.replace(/\s/g, "")}`} className="hover:text-white">
-                Call {site.phoneDisplay}
-              </a>
-            </li>
-            <li>
-              <a href={`mailto:${site.email}`} className="hover:text-white">
+              Email:{" "}
+              <a href={`mailto:${site.email}`} className="text-white hover:text-gold">
                 {site.email}
+              </a>
+            </li>
+            <li>
+              <a href={whatsappLink()} className="hover:text-white">
+                Chat with us on WhatsApp
               </a>
             </li>
             <li>Inspections: {site.inspectionHours}</li>
@@ -47,14 +56,14 @@ export function Footer() {
           <ul className="mt-3 space-y-2">
             {socials.map(([name, url]) => (
               <li key={name}>
-                <a href={url} className="capitalize hover:text-white" rel="noopener" target="_blank">
-                  {name === "tiktok" ? "TikTok" : name === "youtube" ? "YouTube" : name}
+                <a href={url} className="hover:text-white" rel="noopener" target="_blank">
+                  {socialLabels[name] ?? name}
                 </a>
               </li>
             ))}
             <li>
               <Link href="/blog" className="hover:text-white">
-                Blog and news
+                Blog
               </Link>
             </li>
           </ul>
@@ -63,9 +72,7 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-sm text-white/60 md:flex-row md:justify-between">
-          <p>
-            Managed by {site.manager.name}, {site.manager.rcNumber}. Pay only into the company&apos;s official account.
-          </p>
+          <p>Managed by {site.manager.name}. Pay only into the company&apos;s official account.</p>
           <p>
             <Link href="/privacy" className="hover:text-white">
               Privacy

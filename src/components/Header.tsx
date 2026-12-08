@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { nav, site, whatsappLink } from "@/content/site";
+import { nav, site, telLink, whatsappLink } from "@/content/site";
 import { CloseIcon, MenuIcon, WhatsAppIcon } from "./Icons";
 
 export function Header() {
@@ -57,7 +57,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <a href={`tel:${site.phoneDisplay.replace(/\s/g, "")}`} className="mt-2 block text-white/75">
+          <a href={telLink()} className="mt-2 block text-white/75">
             Call {site.phoneDisplay}
           </a>
         </nav>

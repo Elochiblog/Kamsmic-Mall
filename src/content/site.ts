@@ -13,7 +13,6 @@ export const site = {
   shortName: "Kamsmic Mall",
   domain: "kamsmicmall.com",
   url: "https://kamsmicmall.com",
-  tagline: "Shops to let on the Onitsha–Asaba Road",
   description:
     "Kamsmic Shopping Mall is a new three-storey shopping mall on the Onitsha–Asaba Road, Onitsha, with over 200 shops and showrooms, 24-hour power and CCTV.",
 
@@ -43,8 +42,6 @@ export const site = {
 
   manager: {
     name: "Silver Peak Estate Management Limited",
-    // TODO: add the CAC RC number.
-    rcNumber: "RC 0000000",
   },
 
   social: {
@@ -93,7 +90,6 @@ export const shopTypes = [
     price: "From ₦1.5m",
     // Shown as "Good for …", so start in lower case.
     goodFor: "fashion, phones and accessories, pharmacy, cosmetics, POS",
-    available: true,
   },
   {
     floor: "Ground floor",
@@ -101,7 +97,6 @@ export const shopTypes = [
     size: "TODO m²",
     price: "Ask for price",
     goodFor: "supermarkets, electronics, home goods",
-    available: true,
   },
   {
     floor: "First floor",
@@ -109,7 +104,6 @@ export const shopTypes = [
     size: "TODO m²",
     price: "Ask for price",
     goodFor: "boutiques, salons, tailoring, wholesale display",
-    available: true,
   },
   {
     floor: "Second floor",
@@ -117,7 +111,6 @@ export const shopTypes = [
     size: "TODO m²",
     price: "Ask for price",
     goodFor: "showrooms, offices, training, events",
-    available: true,
   },
 ];
 
@@ -242,6 +235,11 @@ export const nav = [
   { label: "Location", href: "/#location" },
   { label: "Blog", href: "/blog" },
 ];
+
+/** Phone link for the official line, e.g. tel:+2348147701717 */
+export function telLink() {
+  return `tel:+${site.whatsapp}`;
+}
 
 /** Builds a WhatsApp link with a ready-written message. */
 export function whatsappLink(

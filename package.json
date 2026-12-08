@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "posts": "node scripts/build-posts.mjs",
-    "predev": "npm run posts",
+    "predev": "pnpm run posts",
     "dev": "next dev",
-    "prebuild": "npm run posts",
+    "prebuild": "pnpm run posts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

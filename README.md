@@ -19,7 +19,6 @@ Every page has search metadata, social preview images, and structured data for G
 **Nearly all the text, prices, contacts and photos live in one file: `src/content/site.ts`.** Search it for `TODO` to find what still needs confirming before launch:
 
 - Shop sizes, prices, and whether ₦1.5m is rent or purchase price
-- Silver Peak's RC number
 - Exact map coordinates of the gate
 - Social page links and inspection hours
 
@@ -47,37 +46,37 @@ Add `draft: true` to hide a post. Posts are converted to data automatically befo
 
 ## Run it on your computer
 
-Needs Node.js 20 or later.
+Needs Node.js 20 or later and pnpm (`npm install -g pnpm`).
 
 ```bash
-npm install
-cp .dev.vars.example .dev.vars   # optional: email settings for the form
-npm run dev                       # http://localhost:3000
-npm run preview                   # the real Cloudflare build, at http://localhost:8787
+pnpm install
+cp .dev.vars.example .dev.vars    # optional: email settings for the form
+pnpm dev                          # http://localhost:3000
+pnpm run preview                  # the real Cloudflare build, at http://localhost:8787
 ```
 
 ## Deploy to Cloudflare
 
 1. Create a free Cloudflare account, then log in from the project folder:
    ```bash
-   npx wrangler login
+   pnpm exec wrangler login
    ```
 2. Deploy:
    ```bash
-   npm run deploy
+   pnpm run deploy
    ```
    The site goes live at `https://kamsmicmall.<your-subdomain>.workers.dev`.
 
-To publish any later change, run `npm run deploy` again.
+To publish any later change, run `pnpm run deploy` again.
 
-**Automatic deploys from GitHub (optional):** push the project to a GitHub repo. In Cloudflare, go to **Workers & Pages → kamsmicmall → Settings → Builds** and connect the repo. Set the build command to `npx opennextjs-cloudflare build` and the deploy command to `npx opennextjs-cloudflare deploy`. Every push to `main` then goes live by itself.
+**Automatic deploys from GitHub (optional):** push the project to a GitHub repo. In Cloudflare, go to **Workers & Pages → kamsmicmall → Settings → Builds** and connect the repo. Set the build command to `pnpm exec opennextjs-cloudflare build` and the deploy command to `pnpm exec opennextjs-cloudflare deploy`. Every push to `main` then goes live by itself.
 
 ## Connect the domain (Namecheap → Cloudflare)
 
 1. In Cloudflare: **Add a domain → kamsmicmall.com → Free plan**. Cloudflare shows two nameservers.
 2. In Namecheap: **Domain List → kamsmicmall.com → Manage → Nameservers → Custom DNS**. Paste the two Cloudflare nameservers and save.
 3. Wait until Cloudflare shows the domain as **Active**. This usually takes under an hour, sometimes up to 24 hours.
-4. In `wrangler.jsonc`, uncomment the `routes` block, then run `npm run deploy`. Cloudflare creates the DNS records and SSL certificate for `kamsmicmall.com` and `www.kamsmicmall.com`.
+4. The `routes` block in `wrangler.jsonc` attaches `kamsmicmall.com` and `www.kamsmicmall.com` to the site; Cloudflare creates their DNS records and SSL certificate on deploy. `www` redirects to the main address (see `next.config.ts`).
 
 ## Email
 
@@ -88,7 +87,7 @@ To publish any later change, run `npm run deploy` again.
 1. Sign up at [resend.com](https://resend.com) (the free tier is enough). Add and verify `kamsmicmall.com`; Resend gives DNS records to add in Cloudflare.
 2. Create an API key and save it as a secret:
    ```bash
-   npx wrangler secret put RESEND_API_KEY
+   pnpm exec wrangler secret put RESEND_API_KEY
    ```
 3. Optional: enquiries go to `shop@kamsmicmall.com` by default. To change that, set `ENQUIRY_TO_EMAIL` and `ENQUIRY_FROM_EMAIL` under **Workers & Pages → kamsmicmall → Settings → Variables and Secrets**.
 
