@@ -21,11 +21,16 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="font-semibold text-white">Leasing</p>
+          <p className="font-semibold text-white">Contact us</p>
           <ul className="mt-3 space-y-2">
             <li>
               <a href={whatsappLink()} className="hover:text-white">
                 WhatsApp {site.phoneDisplay}
+              </a>
+            </li>
+            <li>
+              <a href={`tel:${site.phoneDisplay.replace(/\s/g, "")}`} className="hover:text-white">
+                Call {site.phoneDisplay}
               </a>
             </li>
             <li>

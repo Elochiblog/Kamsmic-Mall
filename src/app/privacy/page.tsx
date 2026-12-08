@@ -25,7 +25,7 @@ export default function Privacy() {
         <h2>How we use it</h2>
         <p>
           We use your details only to reply to your enquiry, arrange inspections and handle your tenancy. We do not
-          sell or share them with anyone outside the leasing team.
+          sell or share them with anyone outside the Kamsmic Mall team.
         </p>
         <h2>How long we keep it</h2>
         <p>

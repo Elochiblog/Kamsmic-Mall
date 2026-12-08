@@ -18,7 +18,6 @@ Every page has search metadata, social preview images, and structured data for G
 
 **Nearly all the text, prices, contacts and photos live in one file: `src/content/site.ts`.** Search it for `TODO` to find what still needs confirming before launch:
 
-- Leasing WhatsApp number and phone
 - Shop sizes, prices, and whether ₦1.5m is rent or purchase price
 - Silver Peak's RC number
 - Exact map coordinates of the gate

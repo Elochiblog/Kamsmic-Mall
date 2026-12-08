@@ -37,4 +37,4 @@ Pay only into the registered company account of the people managing the building
 
 ---
 
-**Looking for a shop on the Onitsha–Asaba Road?** Kamsmic Shopping Mall has lock-up shops, upper floor units and an open hall available now. Message the leasing team to book an inspection.
+**Looking for a shop on the Onitsha–Asaba Road?** Kamsmic Shopping Mall has over 200 shops, from lock-up shops to upper floor units and an open hall, available now. Message our team to book an inspection.

@@ -65,7 +65,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
       <aside className="mt-14 rounded-md bg-cocoa p-7 text-white">
         <p className="font-display text-2xl font-extrabold tracking-tight md:text-3xl">Looking for a shop?</p>
-        <p className="mt-2 text-white/80">Ask the Kamsmic leasing team about sizes, prices and inspection days.</p>
+        <p className="mt-2 text-white/80">Ask the Kamsmic team about sizes, prices and inspection days.</p>
         <a
           href={whatsappLink(`Hello, I read "${post.title}" and I'd like to ask about a shop.`)}
           className="mt-5 inline-flex items-center gap-2 rounded-full bg-gold px-5 py-3 font-semibold text-cocoa"

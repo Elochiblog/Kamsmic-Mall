@@ -17,7 +17,7 @@ const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
 /**
- * Receives the enquiry form and emails it to the leasing team with Resend.
+ * Receives the enquiry form and emails it to the Kamsmic team with Resend.
  * Without RESEND_API_KEY it still answers "ok" with emailed: false, and the
  * visitor is sent on to WhatsApp instead, so no lead is lost.
  */

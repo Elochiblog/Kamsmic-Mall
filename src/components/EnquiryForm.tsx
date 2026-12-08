@@ -58,7 +58,7 @@ export function EnquiryForm() {
       <div className="rounded-lg bg-white p-7 text-cocoa" role="status">
         <p className="font-display text-2xl font-extrabold tracking-tight md:text-3xl">Enquiry received</p>
         <p className="mt-3 text-cocoa/80">
-          The leasing team will call or message you within one working day. For a faster reply, send the same
+          Our team will call or message you within one working day. For a faster reply, send the same
           details on WhatsApp now.
         </p>
         <a

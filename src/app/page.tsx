@@ -34,7 +34,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-5 pt-20 pb-28 md:pt-32 md:pb-40">
           <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-[0.14em] text-white/90 uppercase backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" />
-            Now leasing · {site.address.city}
+            Shops available · {site.address.city}
           </p>
           <h1 className="mt-6 max-w-[14ch] text-5xl sm:text-6xl md:text-7xl">{hero.heading}</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">{hero.body}</p>
@@ -176,7 +176,7 @@ export default function Home() {
       {/* How to get a shop */}
       <section aria-labelledby="steps-heading" className="border-t border-line py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-5">
-          <p className="eyebrow">Leasing</p>
+          <p className="eyebrow">Getting started</p>
           <h2 id="steps-heading" className="mt-4 text-4xl md:text-5xl">
             How to get a shop
           </h2>
@@ -237,7 +237,7 @@ export default function Home() {
             <p className="eyebrow eyebrow-light">Visit the mall</p>
             <h2 className="mt-4 text-4xl md:text-5xl">Book an inspection</h2>
             <p className="mt-5 text-lg leading-relaxed text-white/85">
-              Leave your details and the leasing team will call you back to arrange a visit. Prefer to chat?
+              Leave your details and our team will call you back to arrange a visit. Prefer to chat?
             </p>
             <a
               href={whatsappLink("Hello, I'd like to book an inspection at Kamsmic Shopping Mall.")}

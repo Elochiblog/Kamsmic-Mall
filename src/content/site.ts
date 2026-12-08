@@ -15,12 +15,12 @@ export const site = {
   url: "https://kamsmicmall.com",
   tagline: "Shops to let on the Onitsha–Asaba Road",
   description:
-    "Kamsmic Shopping Mall is a new three-storey shopping mall on the Onitsha–Asaba Road, Onitsha, with shops and showrooms to let, 24-hour power and CCTV.",
+    "Kamsmic Shopping Mall is a new three-storey shopping mall on the Onitsha–Asaba Road, Onitsha, with over 200 shops and showrooms, 24-hour power and CCTV.",
 
-  // TODO: replace with the official leasing line before launch.
-  // Use international format with no spaces or "+" for WhatsApp.
-  whatsapp: "2348000000000",
-  phoneDisplay: "+234 800 000 0000",
+  // The official line for calls and WhatsApp.
+  // For WhatsApp, use international format with no spaces or "+".
+  whatsapp: "2348147701717",
+  phoneDisplay: "+234 814 770 1717",
   email: "shop@kamsmicmall.com",
 
   // TODO: confirm opening hours for inspections.
@@ -66,7 +66,7 @@ export const pricing = {
 
 export const hero = {
   heading: "Your shop on the Onitsha–Asaba Road",
-  body: "A new three-storey shopping mall with lock-up shops, showrooms and office space. Power all day and night, CCTV, and room for your customers to come and go.",
+  body: "A new three-storey shopping mall with over 200 lock-up shops, showrooms and office space. Power all day and night, CCTV, and room for your customers to come and go.",
   image: {
     src: "/images/hero-aerial.webp",
     alt: "Aerial view of Kamsmic Shopping Mall beside the Onitsha–Asaba Road",
@@ -75,7 +75,7 @@ export const hero = {
 
 /** Quick facts in the band under the hero. Keep to three or four. */
 export const highlights = [
-  { value: "3 floors", label: "Ground, first and second" },
+  { value: "200+", label: "Shops across three floors" },
   { value: "24/7", label: "Solar, transformer and street lights" },
   { value: "CCTV", label: "Cameras across the compound" },
   { value: "Ready", label: "Inspect and move in now" },
@@ -203,20 +203,24 @@ export const faqs = [
     a: "Along MCC on the Onitsha–Asaba Road, opposite Chipet filling station and beside Apams Nig. Ltd, Onitsha.",
   },
   {
+    q: "How many shops are in the mall?",
+    a: "Over 200 shops across the ground, first and second floors, from small lock-up shops to an open hall for showrooms and offices.",
+  },
+  {
     q: "How much is a shop?",
     a: "Small shops start from ₦1.5m. Prices depend on the size and floor. Message us for the current price list.", // TODO confirm
   },
   {
     q: "Can I inspect before I pay?",
-    a: "Yes. Book an inspection on WhatsApp and a member of the leasing team will show you round.",
+    a: "Yes. Book an inspection on WhatsApp and a member of our team will show you round.",
   },
   {
     q: "Who manages the mall?",
-    a: "Silver Peak Estate Management Limited manages Kamsmic Shopping Mall and handles all leasing.",
+    a: "Silver Peak Estate Management Limited manages Kamsmic Shopping Mall and handles all shop enquiries and allocations.",
   },
   {
     q: "How do I know I am paying the right people?",
-    a: "Pay only into the Silver Peak Estate Management Limited company account given by our official leasing line. Never pay cash to an agent.",
+    a: "Pay only into the Silver Peak Estate Management Limited company account given by our official line, +234 814 770 1717. Never pay cash to an agent.",
   },
 ];
 

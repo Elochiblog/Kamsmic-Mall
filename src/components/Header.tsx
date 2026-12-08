@@ -26,7 +26,7 @@ export function Header() {
             className="btn inline-flex items-center gap-2 rounded-full bg-gold px-4 py-2 text-sm font-semibold text-cocoa hover:bg-gold-soft"
           >
             <WhatsAppIcon className="h-4 w-4" />
-            Chat with leasing
+            Chat with us
           </a>
         </nav>
 
