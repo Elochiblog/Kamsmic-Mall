@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, telLink, whatsappLink } from "@/content/site";
+import { site, telLink } from "@/content/site";
 
 const socialLabels: Record<string, string> = {
   facebook: "Facebook",
@@ -40,11 +40,6 @@ export function Footer() {
               Email:{" "}
               <a href={`mailto:${site.email}`} className="text-white hover:text-gold">
                 {site.email}
-              </a>
-            </li>
-            <li>
-              <a href={whatsappLink()} className="hover:text-white">
-                Chat with us on WhatsApp
               </a>
             </li>
             <li>Inspections: {site.inspectionHours}</li>
