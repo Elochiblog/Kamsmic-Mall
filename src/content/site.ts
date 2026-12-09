@@ -14,7 +14,7 @@ export const site = {
   domain: "kamsmicmall.com",
   url: "https://kamsmicmall.com",
   description:
-    "Kamsmic Shopping Mall is a new three-storey shopping mall on the Onitsha–Asaba Road, Onitsha, with over 200 shops and showrooms, 24-hour power and CCTV.",
+    "Kamsmic Shopping Mall is a new three-storey shopping mall on the Onitsha–Asaba Road, Onitsha, with over 300 shops and showrooms, 24-hour power and CCTV.",
 
   // The official line for calls and WhatsApp.
   // For WhatsApp, use international format with no spaces or "+".
@@ -63,7 +63,7 @@ export const pricing = {
 
 export const hero = {
   heading: "Your shop on the Onitsha–Asaba Road",
-  body: "A new three-storey shopping mall with over 200 lock-up shops, showrooms and office space. Power all day and night, CCTV, and room for your customers to come and go.",
+  body: "A new three-storey shopping mall with over 300 lock-up shops, showrooms and office space. Power all day and night, CCTV, and room for your customers to come and go.",
   image: {
     src: "/images/hero-aerial.webp",
     alt: "Aerial view of Kamsmic Shopping Mall beside the Onitsha–Asaba Road",
@@ -72,7 +72,7 @@ export const hero = {
 
 /** Quick facts in the band under the hero. Keep to three or four. */
 export const highlights = [
-  { value: "200+", label: "Shops across three floors" },
+  { value: "300+", label: "Shops across three floors" },
   { value: "24/7", label: "Solar, transformer and street lights" },
   { value: "CCTV", label: "Cameras across the compound" },
   { value: "Ready", label: "Inspect and move in now" },
@@ -197,7 +197,7 @@ export const faqs = [
   },
   {
     q: "How many shops are in the mall?",
-    a: "Over 200 shops across the ground, first and second floors, from small lock-up shops to an open hall for showrooms and offices.",
+    a: "Over 300 shops across the ground, first and second floors, from small lock-up shops to an open hall for showrooms and offices.",
   },
   {
     q: "How much is a shop?",
